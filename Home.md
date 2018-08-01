@@ -1,9 +1,9 @@
 Welcome to the OBS-studio-webrtc wiki!
 
 This modified version of OBS-Studio code adds the following features:
+- webrtc support through the open source webrtc.org code
 - (secure) websocket support
 - REST APIs support through CURL
-- (modified) libwebrtc (to compile against OpenSSL) support
 
 It also supports connection to the following WebRTC servers and services:
 - Spank.live
