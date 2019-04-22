@@ -1,3 +1,4 @@
+'''
 // libobs/obs-output.h
 // the capturer will push video frame through this function.
 // the name of the function is not defined here, only the signature
@@ -88,3 +89,4 @@ int32_t IncomingFrame(uint8_t* videoFrame,
                       size_t videoFrameLength,
                       const VideoCaptureCapability& frameInfo,
                       int64_t captureTime = 0) override;
+'''
