@@ -36,7 +36,8 @@
 
         error: os_dlopen(../obs-plugins/obs-outputs.so->../obs-plugins/obs-outputs.so): dlopen(../obs-plugins/obs-outputs.so, 1): Library not loaded: @rpath/WebRTC.framework/WebRTC
 
-you can solve them with some more symbolic links.
+
+you can solve them with some more symbolic links (WebRTC framework)
 
 ## package and release
 
@@ -44,6 +45,6 @@ you can solve them with some more symbolic links.
 
 * check that all the relative paths are generic:
 
-          otool -L  _CPack_Packages/Darwin/Bundle/obs-studio-x64-2.8-3-modified/OBS.app/Contents/Resources/bin/obs
+          otool -L  ...
 
 * do not forget to validate the package on a different (clean, factory reset) computer before making it available.
