@@ -18,9 +18,11 @@
 
 ## runtime dependencies
 
+        sudo python ../CI/install/osx/build_app.py --base-dir rundir/RelWithDebInfo/ 
+
 ### Before any UI gets up
 
-* It builds in a modular structure by default.  To run it via terminal, go to build/rundir/RelWithDebInfo/bin, then type ./obs to run.
+* It builds in a modular structure by default.  To run it via terminal, type "open OBS.app", if it fails, go into OBS.app/Contents/Ressources/bin/ to get the obs binary
 
 * NOTE: If you are running via command prompt, you *must* be in the 'bin' directory specified above, otherwise it will not be able to find its files relative to the binary.
 
@@ -38,9 +40,7 @@ you can solve them with some more symbolic links.
 
 ## package and release
 
-* To create an app bundle instead, use the command: `make package`. This will create a .dmg file with an app bundle inside. This package will be unusable on any other computer.
-
-* Use the Continuous Integration scripts to bundle all the dependencies, and fix all the paths first.
+* To create an app bundle instead, do NOT use the command: `make package`. This would create a .dmg file with an app bundle inside, however this package will be unusable on any other computer than the one it was built on.
 
 * check that all the relative paths are generic:
 
