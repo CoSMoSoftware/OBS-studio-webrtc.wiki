@@ -48,3 +48,20 @@ you can solve them with some more symbolic links (WebRTC framework)
           otool -L  ...
 
 * do not forget to validate the package on a different (clean, factory reset) computer before making it available.
+
+# Windows Directions
+
+## Build
+
+* Libwebrtc 69 community packages can be found here (TO DO)
+* We used the same build environment as libwebrtc 69 (MSVC 15 2017 community)
+* OBS studio win64 dependencies can be downloaded (here)[https://obsproject.com/downloads/dependencies2017.zip]
+* QT 5.9 or newer
+* CMake 3.12 or newer
+* dependency for the websocket client plugin: [OpenSSl 1.1.0](https://mirror.firedaemon.com/index.php?dir=OpenSSL%2F)
+
+## Runtime
+
+You cannot see the plugin loading problems in the terminal anymore, so go in the GUI help->logs->current logs to check if everything went well.
+
+you likely will have to manually copy libssl, libcrypto and libcurl into the obs-plugin dir for now.
