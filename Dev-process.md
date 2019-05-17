@@ -64,4 +64,8 @@ you can solve them with some more symbolic links (WebRTC framework)
 
 You cannot see the plugin loading problems in the terminal anymore, so go in the GUI help->logs->current logs to check if everything went well.
 
-you likely will have to manually copy libssl, libcrypto and libcurl into the obs-plugin dir for now.
+You will likely have the same problem as the mac build: namely dll missing before and after the UI gets up:
+
+* you will be likely getting a lot of missing dynamic libs, especially Qt Framework and WebRTC framework.
+* you likely will have to manually copy libssl, libcrypto and libcurl into the obs-plugin dir for now.
+* the plugins might not be found or loaded, and it likely means there is a dependency problem. Check using dependency walker (here)[http://www.dependencywalker.com] until you find the missing one and copy it over.
