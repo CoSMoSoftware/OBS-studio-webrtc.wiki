@@ -1,4 +1,4 @@
-# Dependencies
+# Dependencies and configuration step
 
 ## libwebrtc
 
@@ -11,15 +11,26 @@ You can either:
 
 In that last case, in order to be compliant with find_package you can either prepare a libwebrtcConfig.cmake file, which should be located along the build artefacts, or a FindLibwebrtc.cmake module that you can keep in your repository. CoSMo packages directly provide their libwebrtcConfig.cmake, and [the following fork](https://github.com/SCG82/OBS-studio-webrtc) has a working example of a FindLibwebrtc.cmake with a manual build of webrtc.
 
-What you do NOT want is to hardcode libwebrtc support in your project.t
+What you do NOT want is to hardcode libwebrtc support in your project.
 
-## Qt5
+You can use the libobs precompiled dependencies (recommended if you want to use the packaging later), or install each dependence yourself (only if you really know what you're doing).
+* windows: OBS studio win64 dependencies can be downloaded (here)[https://obsproject.com/downloads/dependencies2017.zip]
 
-## OpenSSL
+* Qt5 5.9 or newer
+* CMake 3.12 or newer
+* dependency for the websocket client plugin: [OpenSSl 1.1.0](https://mirror.firedaemon.com/index.php?dir=OpenSSL%2F)
 
-## CMake
+Follow these [instructions to configure and build OBS-webrtc](https://github.com/obsproject/obs-studio/wiki/Install-Instructions#windows-build-directions).
+
+**Important** : When setting variables in the CMake-gui, add this variable : 
+ * `OPENSSL_ROOT_DIR` (path to OpenSSL downloaded with the link above)
+   * if openssl-1.1.1c the path is `openssl-1.1.1c-dev/openssl-1.1/x64`
+   * if openssl-1.1.0k :
+     * First, move the folder `include/` into `x64/`
+     * Then set the path to `openssl-1.1.0k-dev/openssl-1.1/x64`
 
 # compilers and build toolchains
+We used the same build environment as libwebrtc 69 (MSVC 15 2017 community)
 
 # getting the source code
 
@@ -39,5 +50,4 @@ What you do NOT want is to hardcode libwebrtc support in your project.t
 
         makedir build && cd build
         cmake .. && make
-
 
