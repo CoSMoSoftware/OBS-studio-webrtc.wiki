@@ -1,9 +1,13 @@
 Welcome to the OBS-studio-webrtc wiki!
 
-This modified version of OBS-Studio code adds the following features:
-- webrtc support through the open source webrtc.org code
-- (secure) websocket support
-- REST APIs support through CURL
+This fork currently supports the following versions:
+- OBS 21
+- WebRTC m69 and m73
+
+It adds the following features:
+- webrtc media stack using the open source webrtc.org code
+- (secure) websocket signalling using websocketpp and asyncio libs.
+- REST signalling using CURL
 
 It also supports connection to the following WebRTC servers and services:
 - ( Spank.live support was deprecated with m73)
@@ -12,7 +16,7 @@ It also supports connection to the following WebRTC servers and services:
 - Evercast.us   **B2C service**
 
 Support for the following servers and services are in progress:
-- Wowza server
+- Wowza server (with their limited webrtc support)
 - INTEL Open WebRTC toolkit (ex "Collaboration Suite for WebRTC")
 
 Support for the following vendor is available in a corresponding Fork
@@ -24,4 +28,4 @@ This is a send-only client in a larger portfolio, focussed on screen and applica
 
 If you are interested, contact CoSMo at www.cosmosoftware.io
 
-
+Developers home is this way.
