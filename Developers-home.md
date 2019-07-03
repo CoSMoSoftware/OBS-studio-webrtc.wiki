@@ -1,10 +1,16 @@
+# Introduction
+
 Welcome to the project.
 
 We strongly suggest that you start with the m73-port branch which contains a lot of improvements, and remove the need to build libwebrtc against OpenSSL.
 
 # Design
 
+## Goal
+
 The idea is to use OBS great capturer and input mixers instead of webrtc capturers, but then use webrtc for the media stack (encoder, RTP packetizer, RTCP controller),  security (DTLS-SRTP encryption), NAT traversal (ICE Transport), and Network Transport.
+
+## Implementation 
 
 In principle, webrtc is closer to RTMP than to HLS or MPEG-DASH, in the sense that it is not file-based, and not HTTP-based. It made sense to re-use the rtmp-service and obs-outputs core plugins to implement WebRTC support. 
 
