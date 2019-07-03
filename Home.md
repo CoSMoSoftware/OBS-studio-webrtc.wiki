@@ -28,4 +28,4 @@ This is a send-only client in a larger portfolio, focussed on screen and applica
 
 If you are interested, contact CoSMo at www.cosmosoftware.io
 
-Developers home is this way.
+[Developer home is this way.](https://github.com/CoSMoSoftware/OBS-studio-webrtc/wiki/Developers-home).
