@@ -60,17 +60,16 @@ VP9 Profile-1 and profile-3 would require supporting two more subsampling modes:
 
 There is no official RoadMap for VP9 (or AV1), but according to comments in the VP9 profile 2 bug, it looks like the goal is to support HDR eventually.
 
-profile 0 - color depth:     8 bit, chroma subsampling: 4:2:0
-profile 1 - color depth:     8 bit, chroma subsampling: 4:2:0, 4:2:2, 4:4:4
-profile 2 - color depth: 10–12 bit, chroma subsampling: 4:2:0
-profile 3 - color depth: 10–12 bit, chroma subsampling: 4:2:0, 4:2:2, 4:4:4
+* profile 0 - color depth:     8 bit, chroma subsampling: 4:2:0
+* profile 1 - color depth:     8 bit, chroma subsampling: 4:2:0, 4:2:2, 4:4:4
+* profile 2 - color depth: 10–12 bit, chroma subsampling: 4:2:0
+* profile 3 - color depth: 10–12 bit, chroma subsampling: 4:2:0, 4:2:2, 4:4:4
 
 Some links and references:
-M48 - Original VP9: https://developers.google.com/web/updates/2016/01/vp9-webrtc
-M60 - VP9 profile-2: https://googlechrome.github.io/samples/media/vp9-codec-string.html
-M73 - PSA explicitly cite VP9 profile 2 for WebRTC
-Code/Patch for VP9 profile 2 support, as a way to HDR.
-https://bugs.chromium.org/p/webrtc/issues/detail?id=9376
+* M48 - [Original VP9](https://developers.google.com/web/updates/2016/01/vp9-webrtc)
+* M60 - [VP9 profile-2](https://googlechrome.github.io/samples/media/vp9-codec-string.html)
+* M73 - PSA explicitly cite VP9 profile 2 for WebRTC
+* [Code/Patch for VP9 profile 2 support, as a way to HDR](https://bugs.chromium.org/p/webrtc/issues/detail?id=9376).
 
 ### Can Janus VideoRoom plugin support VP9 profile-2?
 
