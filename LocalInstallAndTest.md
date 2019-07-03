@@ -26,24 +26,7 @@ you can solve them with some more symbolic links (WebRTC framework).
 
 ## Windows
 
-## Build / Compile
-
-* Libwebrtc 69 community packages can be found here (TO DO)
-* We used the same build environment as libwebrtc 69 (MSVC 15 2017 community)
-* OBS studio win64 dependencies can be downloaded (here)[https://obsproject.com/downloads/dependencies2017.zip]
-* QT 5.9 or newer
-* CMake 3.12 or newer
-* dependency for the websocket client plugin: [OpenSSl 1.1.0](https://mirror.firedaemon.com/index.php?dir=OpenSSL%2F)
-
-Follow these [instructions to configure and build OBS-webrtc](https://github.com/obsproject/obs-studio/wiki/Install-Instructions#windows-build-directions).  
-**Important** : When setting variables in the CMake-gui, add this variable : 
- * `OPENSSL_ROOT_DIR` (path to OpenSSL downloaded with the link above)
-   * if openssl-1.1.1c the path is `openssl-1.1.1c-dev/openssl-1.1/x64`
-   * if openssl-1.1.0k :
-     * First, move the folder `include/` into `x64/`
-     * Then set the path to `openssl-1.1.0k-dev/openssl-1.1/x64`
-
-## Runtime
+### Runtime
 
 You cannot see the plugin loading problems in the terminal anymore, so go in the GUI help->logs->current logs to check if everything went well.
 
