@@ -23,6 +23,21 @@ What you do NOT want is to hardcode libwebrtc support in your project.t
 
 # getting the source code
 
+* Clone the repository and **submodules**:
+
+         git clone --recursive https://github.com/obsproject/obs-studio.git
+
+* If you do not know what submodules are, or you are not using git from the command line, **PLEASE make sure to fetch the submodules too**.
+
 # local build
 
-## C
+* Windows
+* MacOS
+  * Install FFmpeg, x264, Qt5, and cmake (e.g. using macports or homebrew).
+  * Make sure to have the OSX 10.9 or newer SDK installed (comes with recent versions of Xcode)
+  * In a terminal, go to the obs-studio directory create a 'build' sub directory and change to it, then to build, type:
+
+        makedir build && cd build
+        cmake .. && make
+
+
