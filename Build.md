@@ -13,6 +13,8 @@ In that last case, in order to be compliant with find_package you can either pre
 
 What you do NOT want is to hardcode libwebrtc support in your project.
 
+## Others
+
 You can use the libobs precompiled dependencies (recommended if you want to use the packaging later), or install each dependence yourself (only if you really know what you're doing).
 * windows: OBS studio win64 dependencies can be downloaded (here)[https://obsproject.com/downloads/dependencies2017.zip]
 
@@ -50,4 +52,3 @@ We used the same build environment as libwebrtc 69 (MSVC 15 2017 community)
 
         makedir build && cd build
         cmake .. && make
-
