@@ -20,7 +20,7 @@ Support for the following vendor is available in a corresponding Fork
 
 This is a send-only client in a larger portfolio, focussed on screen and application sharing. The CoSMo WebRTC Portfolio is a collection of libraries, SDKs and clients (native mobile, Qt, ...) as well as traversal features (Double Encryption, VP9 SVC, AV1, ...), and testing tools:
 
-![CoSMo WebRTC Portfolio](https://drive.google.com/file/d/1wdKFfirM-KURsI3Y6WW4Ru-PnGz4mzQ0/view?usp=sharing)
+[CoSMo WebRTC Portfolio](https://drive.google.com/file/d/1wdKFfirM-KURsI3Y6WW4Ru-PnGz4mzQ0/view?usp=sharing)
 
 If you are interested, contact CoSMo at www.cosmosoftware.io
 
