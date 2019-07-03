@@ -4,6 +4,16 @@ Welcome to the project.
 
 We strongly suggest that you start with the m73-port branch which contains a lot of improvements, and remove the need to build libwebrtc against OpenSSL.
 
+## a word on forking.
+
+The first temptation for a new vendor is to fork the code, make it private and/or remove any sign of any other vendor. Don't.
+
+First, you cannot legally keep it private if you distribute the result outside your organization, as the code is GPL. Then, forking means updating libwebrtc and OBS versions by yourself, or be late updating compare to the others. Finally, we have put into place a "skin" mechanism by which everyone can customised the look and feel of the final application and its installer.
+
+That way, you can have a fully customised binary to provide to your customers, while keeping all the advantages in terms of update and maintenance of a common core.
+
+Who cares if the class to support other vendors are present, as long as they do not appear in your binary, and you would have to keep the code open source anyway.
+
 # Design
 
 ## Goal
@@ -17,16 +27,6 @@ In principle, webrtc is closer to RTMP than to HLS or MPEG-DASH, in the sense th
 However, unlike rtmp or any other protocol before, WebRTC 1.0 does not mandate any signalling protocol, or signalling transport protocol, even if the handshake itself is standardised (JSEP). Most of the vendors out there use (secure) web socket, so we have added a web socket plugin to implement signalling. We have also implemented the signalling protocol for the Janus (VideoRoom) open source server, the millicast service, and a few others. One can inspire him/herself from them when writing their own. They are used in production. They are all sharing the same media stack.
 
 The code design of the interfaces between OBS capturer and output with libwebrtc, and how to extend the classes to add additional vendors support is detailed on a separate page.
-
-## a word on forking.
-
-The first temptation for a new vendor is to fork the code, make it private and/or remove any sign of any other vendor. Don't.
-
-First, you cannot legally keep it private if you distribute the result outside your organization, as the code is GPL. Then, forking means updating libwebrtc and OBS versions by yourself, or be late updating compare to the others. Finally, we have put into place a "skin" mechanism by which everyone can customised the look and feel of the final application and its installer.
-
-That way, you can have a fully customised binary to provide to your customers, while keeping all the advantages in terms of update and maintenance of a common core.
-
-Who cares if the class to support other vendors are present, as long as they do not appear in your binary, and you would have to keep the code open source anyway.
  
 # Build
 
