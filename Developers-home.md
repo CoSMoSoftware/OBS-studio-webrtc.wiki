@@ -49,8 +49,20 @@ What you do NOT want is to hardcode libwebrtc support in your project.
 
 ### OpenSSL
 
+### CMake
+
 ## compilers and build toolchains
+
+## getting the source code
+
+## local build
+
+### CMake
 
 # Local Install and Test
 
+# Continuous integration Scripts
+
 # Packaging, remote Install and Test
+
+## Dependencies
