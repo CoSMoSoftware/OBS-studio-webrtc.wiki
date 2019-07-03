@@ -2,7 +2,7 @@
 
 Welcome to the project.
 
-We strongly suggest that you start with the m73-port branch which contains a lot of improvements, and remove the need to build libwebrtc against OpenSSL.
+We strongly suggest that you start with the m73-port branch which contains a lot of improvements over Master (69), and remove the need to build libwebrtc against OpenSSL.
 
 ## a word on forking.
 
