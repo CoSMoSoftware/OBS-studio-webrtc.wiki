@@ -22,6 +22,4 @@ Who cares if the class to support other vendors are present, as long as they do 
 
 # Continuous integration Scripts
 
-# Packaging, remote Install and Test
-
-## Dependencies
+# [Packaging, remote Install and Test](https://github.com/CoSMoSoftware/OBS-studido-webrtc/wiki/PackagingRemoteInstallAndTest)
