@@ -20,6 +20,6 @@ Who cares if the class to support other vendors are present, as long as they do 
 
 # [Local Install and Test](https://github.com/CoSMoSoftware/OBS-studio-webrtc/wiki/LocalInstallAndTest)
 
-# Continuous integration Scripts
+# [Continuous integration Scripts](https://github.com/CoSMoSoftware/OBS-studio-webrtc/wiki/CIScripts)
 
 # [Packaging, remote Install and Test](https://github.com/CoSMoSoftware/OBS-studio-webrtc/wiki/PackageRemoteInstallAndTest)
