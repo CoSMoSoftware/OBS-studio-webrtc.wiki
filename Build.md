@@ -11,15 +11,18 @@ You can either:
 
 In that last case, in order to be compliant with find_package you can either prepare a libwebrtcConfig.cmake file, which should be located along the build artefacts, or a FindLibwebrtc.cmake module that you can keep in your repository. CoSMo packages directly provide their libwebrtcConfig.cmake, and [the following fork](https://github.com/SCG82/OBS-studio-webrtc) has a working example of a FindLibwebrtc.cmake with a manual build of webrtc.
 
-What you do NOT want is to hardcode libwebrtc support in your project.
+What you do NOT want is to hardcode libwebrtc support in your project. Do NOT define includes, definitions, source file, libraries and so on in your main project. If you cannot deal with the cmake find_package interface, at least write everything regarding locating libwebrtc, and extracting what you need in variables, in a separate file, and then use those variables in the main code, to isolate it from variation in libwebrtc.
+
+libwebrtc is compiled the official way. On windows it means LLVM compilaer (clang) was used, but the standard libraries and the linker come from MSVC. At the time of writing, MSVC 2017 is needed.
 
 ## Others
 
-You can use the libobs precompiled dependencies (recommended if you want to use the packaging later), or install each dependence yourself (only if you really know what you're doing).
-* windows: OBS studio win64 dependencies can be downloaded (here)[https://obsproject.com/downloads/dependencies2017.zip]
-
+You can use the libobs precompiled dependencies (recommended if you want to use the packaging later), or install each dependence yourself (only if you really know what you're doing, this is really brittle).
+* windows: OBS studio win64 dependencies can be downloaded [here](https://obsproject.com/downloads/dependencies2017.zip)
 * Qt5 5.9 or newer
-* CMake 3.12 or newer
+* CMake 3.12 or newer (obs only needs 2.8)
+
+There is still a dependency on OpenSSL for the signalling transport protocol (websocket). This will be addressed and sync'ed with OBS SSL libraries after the port to 23.
 * dependency for the websocket client plugin: [OpenSSl 1.1.0](https://mirror.firedaemon.com/index.php?dir=OpenSSL%2F)
 
 Follow these [instructions to configure and build OBS-webrtc](https://github.com/obsproject/obs-studio/wiki/Install-Instructions#windows-build-directions).
@@ -45,6 +48,25 @@ We used the same build environment as libwebrtc 69 (MSVC 15 2017 community)
 # local build
 
 * Windows
+  * Scripting needs to be disable for now
+  * You might experience discrepancy in JANSON library setting if you compile it yourself. /MD and /MT flags are being wrongly switch somewhere, and we are working on fixing this.
+  * in an (msvc 2017 x64 native) CMD prompt run:
+
+        makedir build && cd build
+        cmake
+          -G "Visual Studio 15 2017 Win64"
+          -DENABLE_SCRIPTING=OFF
+          -DCOPIED_DEPENDENCIES=false
+          -DCOPY_DEPENDENCIES=true
+          -DBUILD_CAPTIONS=false
+          -DCOMPILE_D3D12_HOOK=true
+          -DBUILD_BROWSER=false
+          -DQt5_DIR=%qt5Path%
+          -Dlibwebrtc_DIR=%libwebrtcPath%
+          -DOPENSSL_ROOT_DIR=%opensslPath%
+          ..
+        cmake --build . --config Release
+
 * MacOS
   * Install FFmpeg, x264, Qt5, and cmake (e.g. using macports or homebrew).
   * Make sure to have the OSX 10.9 or newer SDK installed (comes with recent versions of Xcode)
