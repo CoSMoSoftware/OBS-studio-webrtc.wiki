@@ -55,17 +55,17 @@ We used the same build environment as libwebrtc 69 (MSVC 15 2017 community)
   * in an (msvc 2017 x64 native) CMD prompt run:
 
         makedir build && cd build
-        cmake
-          -G "Visual Studio 15 2017 Win64"
-          -DENABLE_SCRIPTING=OFF
-          -DCOPIED_DEPENDENCIES=false
-          -DCOPY_DEPENDENCIES=true
-          -DBUILD_CAPTIONS=false
-          -DCOMPILE_D3D12_HOOK=true
-          -DBUILD_BROWSER=false
-          -DQt5_DIR=%qt5Path%
-          -Dlibwebrtc_DIR=%libwebrtcPath%
-          -DOPENSSL_ROOT_DIR=%opensslPath%
+        cmake ^
+          -G "Visual Studio 15 2017 Win64" ^
+          -DENABLE_SCRIPTING=OFF ^
+          -DCOPIED_DEPENDENCIES=false ^
+          -DCOPY_DEPENDENCIES=true ^
+          -DBUILD_CAPTIONS=false ^
+          -DCOMPILE_D3D12_HOOK=true ^
+          -DBUILD_BROWSER=false ^
+          -DQt5_DIR=%qt5Path% ^
+          -Dlibwebrtc_DIR=%libwebrtcPath% ^
+          -DOPENSSL_ROOT_DIR=%opensslPath% ^
           ..
         cmake --build . --config Release
 
