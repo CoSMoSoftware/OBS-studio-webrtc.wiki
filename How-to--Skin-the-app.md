@@ -15,7 +15,11 @@ Each item will eventually have a page or a ticket for reference.
    1. Add "XXX Studio is for live single and multi camera film shoot streaming ..."
 1. Change Quit OBS menu to Quit XXX
 1. Turn off the auto update feature
-1. Under Preferences>Service remove all options of Service apart from <service> and rename it XXX.
+1. Under Preferences>Service remove all options of Service apart from <Millicast>
+   1. Rename it XXX.
+```
+  plugins/rtmp-services/webrtc-millicast.c:	return "Millicast WebRTC Streaming Platform";
+```
 
 # On-Disk Features
 1. Change name of Application support folder, logs and crash reports to XXX
