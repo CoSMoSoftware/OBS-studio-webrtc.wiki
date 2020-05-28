@@ -30,3 +30,6 @@ Each item will eventually have a page or a ticket for reference.
 ```
 1. Rename installer package to xxx-<mac|win>-<version>.<dmg|xxx>
 1. In installer pages change logo and replace all instances of OBS with XXX
+```
+  UI/data/locale/en-US.ini 
+```
