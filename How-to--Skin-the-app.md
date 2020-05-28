@@ -23,6 +23,10 @@ Each item will eventually have a page or a ticket for reference.
 ```
   plugins/rtmp-services/webrtc-millicast.c:	return "Millicast WebRTC Streaming Platform";
 ```
+1. Update title bar:
+```
+  UI/window-basic-main.cpp 
+```
 
 # On-Disk Features
 1. Change name of Application support folder, logs and crash reports to XXX
