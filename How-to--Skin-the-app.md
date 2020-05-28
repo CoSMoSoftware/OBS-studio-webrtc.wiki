@@ -25,5 +25,8 @@ Each item will eventually have a page or a ticket for reference.
 1. Change the Mac system Tray icons (Top right) to XXX icons. .icns file to be supplied
 1. Replace App icon with XXX logo
 1. Replace App name with XXX
+```
+  UI/CMakeLists.txt:	set( _gui_name XXX )
+```
 1. Rename installer package to xxx-<mac|win>-<version>.<dmg|xxx>
 1. In installer pages change logo and replace all instances of OBS with XXX
