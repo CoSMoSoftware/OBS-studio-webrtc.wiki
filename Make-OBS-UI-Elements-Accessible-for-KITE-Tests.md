@@ -58,8 +58,9 @@ File `UI/forms/OBSBasicSettings.ui`
 ```
 **New version for KITE (to de added)**
 
-Note that each new QPushButton is added to a QButtonGroup  through an attribute "buttongroup" having the name "basicSettingsButtonGroup".
+Note that each new QPushButton is added to a QButtonGroup through the attribute "buttongroup" having the name "basicSettingsButtonGroup".
 ```
+       <item>
         <widget class="QPushButton" name="SettingsGeneralButton">
          <property name="text">
           <string>Basic.Settings.General</string>
@@ -72,4 +73,22 @@ Note that each new QPushButton is added to a QButtonGroup  through an attribute 
           <string notr="true">basicSettingsButtonGroup</string>
          </attribute>
         </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="SettingsStreamButton">
+         <property name="text">
+          <string>Basic.Settings.Stream</string>
+         </property>
+         <property name="icon">
+          <iconset resource="obs.qrc">
+           <normaloff>:/settings/images/settings/stream.svg</normaloff>:/settings/images/settings/stream.svg</iconset>
+         </property>
+         <attribute name="buttonGroup">
+          <string notr="true">basicSettingsButtonGroup</string>
+         </attribute>
+        </widget>
+       </item>
+       <item>
+        [...]
+       </item>
 ```
