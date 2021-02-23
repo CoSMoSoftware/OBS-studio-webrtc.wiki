@@ -95,6 +95,8 @@ Note that each new QPushButton is added to a QButtonGroup through the attribute 
 
 At the end of file `UI/forms/OBSBasicSettings.ui` add a new entry in the `<connections>` section for the "basicSettingsButtonGroup".
 ```
+ <connections>
+  [...]
   <connection>
    <sender>basicSettingsButtonGroup</sender>
    <signal>buttonClicked(int)</signal>
@@ -111,6 +113,7 @@ At the end of file `UI/forms/OBSBasicSettings.ui` add a new entry in the `<conne
     </hint>
    </hints>
   </connection>
+ </connections> 
 ```
 
 Finally do not forget to add the new "basicSettingsButtonGroup" to the `<buttongroups>` section.
