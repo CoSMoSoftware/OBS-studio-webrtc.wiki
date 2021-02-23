@@ -12,7 +12,7 @@ To make them accessible to KITE, just remove the "checkable" property from file 
 Original widgets shown on the left are not buttons but a list of widgets in a QListWidget object which are not accessible to KITE.
 This QLisWidget object will be replaced by a QButtonGroup container which will contain QPushButtons, those push buttons are accessible to KITE.
 
-File `UI/forms/OBSBasic.ui`
+File `UI/forms/OBSBasicSettings.ui`
 
 **Old version (to be removed)**
 ```
@@ -57,3 +57,17 @@ File `UI/forms/OBSBasic.ui`
       </widget>
 ```
 **New version for KITE (to de added)**
+```
+        <widget class="QPushButton" name="SettingsGeneralButton">
+         <property name="text">
+          <string>Basic.Settings.General</string>
+         </property>
+         <property name="icon">
+          <iconset resource="obs.qrc">
+           <normaloff>:/settings/images/settings/general.svg</normaloff>:/settings/images/settings/general.svg</iconset>
+         </property>
+         <attribute name="buttonGroup">
+          <string notr="true">basicSettingsButtonGroup</string>
+         </attribute>
+        </widget>
+```
