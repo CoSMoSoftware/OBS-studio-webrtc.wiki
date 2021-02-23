@@ -119,7 +119,7 @@ At the end of file `UI/forms/OBSBasicSettings.ui` add a new entry in the `<conne
 Finally do not forget to add the new "basicSettingsButtonGroup" to the `<buttongroups>` section.
 ```
  <buttongroups>
-  <buttongroup name="basicSettingsButtonGroup"/>
   [...]
+  <buttongroup name="basicSettingsButtonGroup"/>
  </buttongroups>
 ```
