@@ -116,8 +116,9 @@ At the end of file `UI/forms/OBSBasicSettings.ui` add a new entry in the `<conne
  </connections> 
 ```
 
-Finally do not forget to add the new "basicSettingsButtonGroup" to the `<buttongroups>` section at the very end of file `UI/forms/OBSBasicSettings.ui` (create the section `<buttongroups>` if it does not exist yet).
+Finally do not forget to add the new "basicSettingsButtonGroup" to the `<buttongroups>` section at the very end of file `UI/forms/OBSBasicSettings.ui` (if section `<buttongroups>` does not exist yet, create it after the end of section `<connections>`).
 ```
+ </connections> 
  <buttongroups>
   [...]
   <buttongroup name="basicSettingsButtonGroup"/>
