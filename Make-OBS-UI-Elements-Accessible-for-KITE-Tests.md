@@ -92,3 +92,31 @@ Note that each new QPushButton is added to a QButtonGroup through the attribute 
         [...]
        </item>
 ```
+
+At the end of file `UI/forms/OBSBasicSettings.ui` add a new entry in the `<connections>` section for the "basicSettingsButtonGroup".
+```
+  <connection>
+   <sender>basicSettingsButtonGroup</sender>
+   <signal>buttonClicked(int)</signal>
+   <receiver>settingsPages</receiver>
+   <slot>setCurrentIndex(int)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>-1</x>
+     <y>-1</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>20</x>
+     <y>20</y>
+    </hint>
+   </hints>
+  </connection>
+```
+
+Finally do not forget to add the new "basicSettingsButtonGroup" to the `<buttongroups>` section.
+```
+ <buttongroups>
+  <buttongroup name="basicSettingsButtonGroup"/>
+  [...]
+ </buttongroups>
+```
