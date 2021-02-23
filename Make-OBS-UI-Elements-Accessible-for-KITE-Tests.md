@@ -57,6 +57,8 @@ File `UI/forms/OBSBasicSettings.ui`
       </widget>
 ```
 **New version for KITE (to de added)**
+
+Note that each new QPushButton is added to a QButtonGroup  through an attribute "buttongroup" having the name "basicSettingsButtonGroup".
 ```
         <widget class="QPushButton" name="SettingsGeneralButton">
          <property name="text">
